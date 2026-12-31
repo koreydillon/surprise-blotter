@@ -1,0 +1,428 @@
+{
+  "checked": "2026-12-31",
+  "corrections": [],
+  "home": {
+    "lead": {
+      "title": "Next vote: Tue, Jan. 5",
+      "text": "The City Council meets at 6 p.m. On the agenda: a Blue Cross Blue Shield of Arizona Foundation grant agreement that moves $100,000 in budget authority, and the city's financial status report through September 2026.",
+      "linkText": "See the agenda and how to speak"
+    }
+  },
+  "elsewhere": [
+    {
+      "topic": "A state study of a 163rd Avenue overpass at Grand Avenue",
+      "outlet": "The Surprise Standard",
+      "when": "Dec 29",
+      "url": "https://thesurprisestandard.com/story/grand-avenue-163rd-overpass-study"
+    },
+    {
+      "topic": "The next lane opening and closure on 163rd Avenue",
+      "outlet": "AZBEX",
+      "when": "Dec 29",
+      "url": "https://azbex.com/local-projects/arizona-projects-12-29-26/"
+    },
+    {
+      "topic": "A new Southwest Gas operations center opens in Surprise",
+      "outlet": "Surprise Independent",
+      "when": "December",
+      "url": "https://www.yourvalley.net/surprise-independent/stories/southwest-gas-surprise-operations-center-opens-in-community,753494"
+    },
+    {
+      "topic": "How the city's water supply shapes future growth",
+      "outlet": "The Surprise Standard",
+      "when": "Dec 26",
+      "url": "https://thesurprisestandard.com/story/surprise-water-growth"
+    },
+    {
+      "topic": "A Dysart school board decision on a college career pathway",
+      "outlet": "The Surprise Standard",
+      "when": "Dec 17",
+      "url": "https://thesurprisestandard.com/story/dysart-board-approves-grand-canyon-university-pathway-aimed-at-semicon"
+    },
+    {
+      "topic": "A mid-year amendment to the city budget",
+      "outlet": "The Surprise Standard",
+      "when": "Dec 11",
+      "url": "https://thesurprisestandard.com/story/budget-amendment-would-more-than-double-surprises-fiscal-2027-continge"
+    },
+    {
+      "topic": "A city water credit agreement tied to Asante South",
+      "outlet": "The Surprise Standard",
+      "when": "Dec 3",
+      "url": "https://thesurprisestandard.com/story/surprise-council-approves-trading-625-acre-feet-of-city-water-credits"
+    },
+    {
+      "topic": "A change in which city department oversees park rangers",
+      "outlet": "The Surprise Standard",
+      "when": "Nov 16",
+      "url": "https://thesurprisestandard.com/story/surprise-council-to-weigh-moving-park-rangers-to-police"
+    }
+  ],
+  "agendas": [
+    {
+      "title": "On the agenda: Tue, Jan. 5, 6 p.m.",
+      "past": false,
+      "items": [
+        {
+          "label": "Vote:",
+          "text": "Resolution 2027-09, an agreement with the Blue Cross Blue Shield of Arizona Foundation to accept a grant, moving $100,000 in budget authority."
+        },
+        {
+          "label": "Presentation:",
+          "text": "the city's FY2027 Financial Status Report through September 2026."
+        },
+        {
+          "label": "Consent agenda:",
+          "text": "approval of the Dec. 15 meeting minutes."
+        },
+        {
+          "label": "Want to speak?",
+          "text": "Fill out a Public Comment Form at the door before the meeting starts, or [online](https://surpriseaz-services.app.transform.civicplus.com/forms/24865) at least one hour ahead. Speakers get three minutes per item."
+        }
+      ],
+      "note": "Read from the city's posted agenda on Dec. 31. Agendas can be amended. [Open the agenda](https://surpriseaz.portal.civicclerk.com/event/4720/overview)"
+    },
+    {
+      "title": "What was on the table Dec. 15",
+      "past": true,
+      "items": [
+        {
+          "label": "Water:",
+          "text": "the Drought Preparedness Plan Update (Resolution 2026-138), which the city has since announced as approved, plus two agreements to take part in the 700+ System Conservation Plan with state and federal water agencies (Resolutions 2026-150 and 2026-161)."
+        },
+        {
+          "label": "Budget:",
+          "text": "an amendment closing out Fiscal Year 2026 (Resolution 2026-156) and one moving FY2027 budget authority within grant and capital projects to or from contingency (Resolution 2026-171)."
+        },
+        {
+          "label": "Public safety grants:",
+          "text": "$130,700 from the Arizona Department of Public Safety for crime victim services (Resolution 2026-174) and $5,600 to continue the Victims' Rights Program (Resolution 2026-173)."
+        },
+        {
+          "label": "Business:",
+          "text": "a recommendation to the state on a new liquor license for the Chipotle at 23104 N. 163rd Ave."
+        },
+        {
+          "label": "State priorities:",
+          "text": "the city's 2027 Legislative Agenda."
+        }
+      ],
+      "note": "These are agenda items as the city posted them. All but the last sat on the consent agenda, which can pass in one motion without discussion. For how each vote went, see the minutes. [Open the Dec. 15 agenda](https://surpriseaz.portal.civicclerk.com/event/4706/overview)"
+    }
+  ],
+  "cityHall": [
+    {
+      "date": "2026-12-21",
+      "topic": "Water",
+      "title": "Council approves an updated drought plan",
+      "summary": "The city says the Community Water Systems Drought Preparedness and Resiliency Plan lays out short-term and long-term measures. The full plan is linked from the city's announcement.",
+      "posted": "Posted Dec 21",
+      "sources": [
+        { "name": "City of Surprise", "url": "https://surpriseaz.gov/city-news?contentId=224b9903-6ac1-491b-9a3e-ab9e0fe4802b" }
+      ],
+      "home": true
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "Roads",
+      "big": "15 months",
+      "title": "163rd Avenue is in its final widening phase",
+      "summary": "That is the city's estimate for the Happy Valley Road to Jomax Road stretch, including the Jomax intersection, with work starting June 2026.",
+      "posted": "City project page",
+      "sources": [
+        { "name": "City of Surprise", "url": "https://surpriseaz.gov/us60loop303" }
+      ],
+      "home": true
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "Roads",
+      "title": "Three more road projects on the city's timeline",
+      "summary": "Jomax Road extension between Dysart Road and 126th Drive: spring 2027. Happy Valley Road widening east of 163rd Avenue: late 2027. A new Loop 303 interchange at 155th Avenue: spring 2028. Dates are the city's current estimates.",
+      "posted": "City project page",
+      "sources": [
+        { "name": "City of Surprise", "url": "https://surpriseaz.gov/us60loop303" }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "topic": "Roads",
+      "title": "Long-term: 163rd Avenue over the railroad at Grand",
+      "summary": "The city lists an ADOT project for a new US 60 and Loop 303 interchange with 163rd Avenue carried over the tracks. The city page gives no cost or start date.",
+      "posted": "City project page",
+      "sources": [
+        { "name": "City of Surprise", "url": "https://surpriseaz.gov/us60loop303" }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "topic": "New rules",
+      "title": "Surprise adopts its own e-bike and e-scooter laws",
+      "summary": "A new city ordinance covers how e-bikes, miniature and standup e-scooters and other motorized devices can be operated. The city's announcement has the rules.",
+      "posted": "Posted Nov 18",
+      "sources": [
+        { "name": "City of Surprise", "url": "https://surpriseaz.gov/city-news?contentId=31a24574-d0f2-4ea3-a252-7e0e16696c0a" }
+      ],
+      "home": true
+    },
+    {
+      "date": "2026-11-18",
+      "topic": "Parks",
+      "title": "Council unanimously approves a Parks and Recreation Master Plan",
+      "summary": "The vote came at a regular Tuesday council meeting, according to the city's Nov. 18 announcement.",
+      "posted": "Posted Nov 18",
+      "sources": [
+        { "name": "City of Surprise", "url": "https://surpriseaz.gov/city-news?contentId=78fc529d-ad68-4137-8610-55e226624b61" }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "topic": "Money for you",
+      "title": "Grants for plumbing repairs, if you qualify",
+      "summary": "The city says it is helping income-eligible homeowners fix plumbing problems that may be wasting water. Eligibility details are in the announcement.",
+      "posted": "Posted Nov 10",
+      "sources": [
+        { "name": "City of Surprise", "url": "https://surpriseaz.gov/city-news?contentId=b63db07b-14a7-4c9e-beab-0d7d65119565" }
+      ]
+    },
+    {
+      "date": "2026-12-31",
+      "topic": "Free",
+      "title": "Free water-wise workshops for the new year",
+      "summary": "The city is offering free conservation workshops and resources for residents. Holiday recycling and disposal services are also free for residents this season.",
+      "posted": "Posted Dec 31 and Dec 9",
+      "sources": [
+        { "name": "Workshops", "url": "https://surpriseaz.gov/city-news?contentId=c56d7ff9-eb56-456d-bb9a-bca022b1177a" },
+        { "name": "Recycling", "url": "https://surpriseaz.gov/city-news?contentId=a1fa76ad-f653-4452-ad04-f5873a6e9f39" }
+      ]
+    }
+  ],
+  "meetings": [
+    {
+      "date": "2027-01-05",
+      "time": "6 p.m.",
+      "title": "Regular City Council Meeting",
+      "url": "https://surpriseaz.gov?contentId=fa9be326-bf0b-4fd6-b081-14654bd994cf",
+      "note": "Agendas post at [City Meeting Agendas](https://surpriseaz.gov/468/City-Meeting-Agendas)."
+    },
+    {
+      "date": "2027-01-05",
+      "time": "4 p.m.",
+      "title": "Council Work Session",
+      "note": "Listed by the city as canceled.",
+      "canceled": true
+    },
+    {
+      "date": "2027-01-13",
+      "time": "6 to 8 p.m.",
+      "title": "District 6 Community Meeting",
+      "url": "https://surpriseaz.gov?contentId=50bf4fc0-0392-4faa-9f30-1aac5739f461",
+      "note": "With Councilmember Judd. Head Right Brewing Company, 14312 W. Waddell Rd."
+    },
+    {
+      "date": "2027-01-14",
+      "time": "6 to 8 p.m.",
+      "title": "Library Commission Meeting",
+      "url": "https://surpriseaz.gov?contentId=b1f2ee33-1f3a-4c97-b35a-69a7ae16d45d",
+      "note": "Advises the city on library policy."
+    },
+    {
+      "date": "2027-01-27",
+      "time": "6 to 7 p.m.",
+      "title": "District 4 Community Meeting",
+      "url": "https://surpriseaz.gov?contentId=b4962e5f-bf6a-4f50-82f5-2fc82374361f",
+      "note": "With Councilmember Melton. Sun Village, Ocotillo Room, 17300 N. Sun Village Pkwy."
+    }
+  ],
+  "blotter": [
+    {
+      "date": "2026-12-22",
+      "category": "community",
+      "status": "Resolved",
+      "title": "Dog missing since the parade crash is found and back home",
+      "summary": "Teddy, a family dog that ran off after the Dec. 18 UTV crash, was located by volunteer trappers several days later and returned to his family.",
+      "source": { "name": "FOX 10 Phoenix", "url": "https://www.fox10phoenix.com/news/volunteer-trappers-rescue-missing-dog-teddy-days-after-surprise-utv-rollover-crash" }
+    },
+    {
+      "date": "2026-12-21",
+      "category": "traffic",
+      "status": "Under investigation",
+      "title": "Dump truck crash on 163rd Avenue sends two people to the hospital",
+      "summary": "Officers were called around 1 p.m. to 163rd Avenue near Dixileta Drive. Two people were hospitalized, one with serious injuries. 163rd was closed between Duane Lane and Windstone Trail during the response.",
+      "unknown": "the cause, and how many vehicles and people were involved in total.",
+      "source": { "name": "Arizona's Family", "url": "https://www.azfamily.com/2026/12/21/2-hospitalized-after-multi-vehicle-crash-surprise/" }
+    },
+    {
+      "date": "2026-12-18",
+      "category": "traffic",
+      "status": "Under investigation",
+      "title": "Four hospitalized after a UTV overturns during a private holiday light parade",
+      "summary": "A decorated side-by-side UTV was hit by another vehicle and rolled near Litchfield and Redfield roads. Two of the four people hospitalized were in serious condition. Police said the UTV driver failed to yield on a left turn and that impairment is believed to have contributed. The parade was not a city event.",
+      "unknown": "whether anyone will be cited or charged, and the condition of the other two people.",
+      "source": { "name": "FOX 10 Phoenix", "url": "https://www.fox10phoenix.com/news/4-hospitalized-2-seriously-injured-after-holiday-light-parade-utv-rollover-crash-surprise" }
+    },
+    {
+      "date": "2026-12-10",
+      "category": "police",
+      "label": "Police notice",
+      "status": "Official notice",
+      "title": "Surprise PD posts its reminder on Arizona fireworks laws",
+      "summary": "Ahead of New Year's, the department published a rundown of what state law allows for buying and using fireworks. Read the notice itself for the rules.",
+      "source": { "name": "Surprise Police Department", "url": "https://surpriseaz.gov/police-department?contentId=3d45c01f-c420-4bf5-ab84-26cc17736d3a" }
+    },
+    {
+      "date": "2026-12-09",
+      "category": "civic",
+      "status": "Ongoing",
+      "title": "Attorney general asks DHS to drop its detention center plan for a Surprise warehouse",
+      "summary": "Arizona Attorney General Kris Mayes filed a comment letter saying the federal draft environmental review falls short on community impact. A court order agreed to by the state and DHS currently bars detaining anyone at the warehouse while the review continues. This summary covers the attorney general's filing only, not DHS's response.",
+      "source": { "name": "Arizona's Family", "url": "https://www.azfamily.com/2026/12/09/ag-mayes-urges-dhs-abandon-surprise-detention-center-plan/" }
+    },
+    {
+      "date": "2026-12-08",
+      "category": "police",
+      "status": "Tips requested",
+      "title": "Police look for whoever left a dog tied to a trash can near 190th and Peoria",
+      "summary": "A 2-year-old Australian shepherd mix was found strapped to a public trash can. A resident freed him and animal control took him in.",
+      "help": "623-222-TIPS (8477) or crimetips@surpriseaz.gov.",
+      "source": { "name": "FOX 10 Phoenix", "url": "https://www.fox10phoenix.com/news/police-say-there-is-no-excuse-after-dog-is-found-tied-trash-bin-surprise" }
+    },
+    {
+      "date": "2026-12-04",
+      "category": "weather",
+      "status": "Help requested",
+      "title": "Farm Angels Sanctuary asks for help after its worst flooding in nearly a decade",
+      "summary": "Storms left more than 100 rescued animals with very little dry ground. The founder is asking for raised platforms or a barn.",
+      "source": { "name": "FOX 10 Phoenix", "url": "https://www.fox10phoenix.com/news/surprise-animal-sanctuary-seeks-help-after-worst-flooding-nearly-10-years" }
+    },
+    {
+      "date": "2026-12-02",
+      "category": "weather",
+      "status": "Resolved",
+      "title": "Three water rescues in about an hour as floodwater traps drivers",
+      "summary": "Firefighters pulled three people from flooded roads across Surprise during the early December storm.",
+      "source": { "name": "FOX 10 Phoenix (video)", "url": "https://www.fox10phoenix.com/video/fmc-a4cfq52t2mh15x7s" }
+    }
+  ],
+  "where": [
+    { "place": "163rd Avenue near Dixileta Drive", "date": "2026-12-21", "note": "Multi-vehicle crash, two hospitalized" },
+    { "place": "Litchfield Road and Redfield Road", "date": "2026-12-18", "note": "UTV rollover, four hospitalized" },
+    { "place": "190th Avenue and Peoria Avenue", "date": "2026-12-08", "note": "Abandoned dog, police seeking tips" },
+    { "place": "Peoria Avenue and Sarival Avenue", "date": "2026-11-23", "note": "Three-vehicle rollover, injuries not life-threatening" }
+  ],
+  "tools": [
+    {
+      "title": "Neighborhood Crime Map",
+      "url": "https://communitycrimemap.com/",
+      "note": "The map Surprise PD links to for reported crime near an address."
+    },
+    {
+      "title": "Surprise Public Safety Dashboard",
+      "url": "https://surprise.app.envisio.com/corporate/performance_analytics/published_static/mGN8ge",
+      "note": "Calls for service, response times, traffic incidents, crime and arrests. The city says it updates monthly."
+    }
+  ],
+  "archive": [
+    {
+      "date": "2026-11-23",
+      "category": "traffic",
+      "status": "Cause not released",
+      "title": "Three-vehicle rollover at Peoria and Sarival sends several people to hospitals",
+      "summary": "Police described the injuries as not life-threatening. Traffic was restricted in every direction at the intersection for a time.",
+      "source": { "name": "FOX 10 Phoenix", "url": "https://www.fox10phoenix.com/news/3-car-crash-sends-multiple-people-hospital-surprise-pd" }
+    },
+    {
+      "date": "2026-11-20",
+      "category": "community",
+      "status": "Feature",
+      "title": "An escaped emu roams a rural Surprise neighborhood for days",
+      "summary": "Neighbors near Loop 303 tracked the bird and shared video. Wildlife experts said to keep your distance and call animal control.",
+      "source": { "name": "FOX 10 Phoenix", "url": "https://www.fox10phoenix.com/news/loose-emu-wanders-rural-surprise-neighborhood-days" }
+    },
+    {
+      "date": "2026-11-18",
+      "category": "civic",
+      "status": "Approved",
+      "title": "Council unanimously adopts a new Parks and Recreation Master Plan",
+      "summary": "The plan is meant to guide how the city builds and runs parks and programs in the years ahead.",
+      "source": { "name": "City of Surprise", "url": "https://surpriseaz.gov/city-news?contentId=78fc529d-ad68-4137-8610-55e226624b61" }
+    },
+    {
+      "date": "2026-04-20",
+      "category": "police",
+      "status": "Footage released",
+      "title": "Surprise PD releases body camera video from a December 2025 police shooting",
+      "summary": "The department said officers shot a man armed with a knife on Dec. 11, 2025, after a long early-morning crisis negotiation. The footage shows an officer trying to talk him into putting the knife down.",
+      "source": { "name": "KTAR News", "url": "https://ktar.com/arizona-news/surprise-officer-involved-shooting/5850055/" }
+    }
+  ],
+  "events": [
+    {
+      "date": "2027-01-02",
+      "time": "10 a.m. to noon",
+      "title": "Mayor's Literacy Challenge Kick-Off Party",
+      "url": "https://surpriseaz.gov/special-events?contentId=7282ff11-0b01-4bea-97ff-0e860ddcfa8c",
+      "place": "Asante Library",
+      "home": true
+    },
+    {
+      "date": "2027-01-04",
+      "day": "Jan 4 to 13",
+      "time": "Mon to Wed",
+      "title": "MLK Donation Drive",
+      "url": "https://surpriseaz.gov/mlk-day-of-celebration",
+      "place": "The Vista Center for the Arts and other city collection sites"
+    },
+    {
+      "date": "2027-01-08",
+      "time": "9 a.m. to 2 p.m.",
+      "title": "Fire First Friday Community Safety Class",
+      "url": "https://surpriseaz.gov/",
+      "place": "Listed on the city calendar",
+      "home": { "place": "" }
+    },
+    {
+      "date": "2027-01-16",
+      "time": "8 a.m. to noon",
+      "title": "11th Annual MLK Day of Celebration and Service",
+      "url": "https://surpriseaz.gov/mlk-day-of-celebration",
+      "place": "The Vista Center for the Arts, 15660 N. Parkview Pl. Breakfast and check-in at 8, program at 9, service projects from 10.",
+      "home": { "title": "MLK Day of Celebration and Service", "place": "The Vista" }
+    },
+    {
+      "date": "2027-01-16",
+      "time": "9 a.m. to noon",
+      "title": "Itty Bitty Open",
+      "url": "https://surpriseaz.gov/city-news?contentId=d8b386c3-8aa2-448f-81d1-5f7903dffb90",
+      "place": "Marley Park. Free intro event for ages 3 to 5."
+    },
+    {
+      "date": "2027-01-16",
+      "time": "7 p.m.",
+      "title": "Alfreda Sings: Divas of Soul with the West Valley Symphony",
+      "url": "https://surpriseaz.gov/city-news?contentId=b5641a3e-b699-4e8a-895b-555ff8308f1d",
+      "place": "The Vista Center for the Arts, Main Stage"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "Noon to 4 p.m.",
+      "title": "Roots of Creation: Art and Nature Festival",
+      "url": "https://surpriseaz.gov/1335/Events-Programs",
+      "place": "Xeriscape Demonstration Garden at Surprise City Hall"
+    },
+    {
+      "date": "2027-02-05",
+      "time": "5 to 9 p.m.",
+      "title": "Backyard Bash",
+      "url": "https://surpriseaz.gov/special-events?contentId=ddda1f7d-fc0b-43ed-9b90-363a74677ad6",
+      "place": "Mark Coronado Park"
+    },
+    {
+      "date": "2027-03-05",
+      "time": "7 p.m.",
+      "title": "9th Annual Spring Training 5K and 1K Fun Run",
+      "url": "https://surpriseaz.gov/city-news?contentId=029dc4b9-d4e7-4f69-b6f0-910cc96cbbfd",
+      "place": "Registration is open."
+    }
+  ]
+}

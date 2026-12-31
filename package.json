@@ -2,5 +2,8 @@
   "name": "surprise-blotter",
   "private": true,
   "version": "1.0.0",
+  "scripts": {
+    "validate": "node scripts/validate.js"
+  },
   "dependencies": { "@vercel/blob": "^3.0.1" }
 }
