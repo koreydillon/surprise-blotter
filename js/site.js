@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  var VIEWS = ['home', 'city-hall', 'blotter', 'events', 'about'];
+  var VIEWS = ['home', 'city-hall', 'blotter', 'events', 'about', 'privacy'];
   var CATEGORY_LABELS = { police: 'Police', traffic: 'Traffic', weather: 'Weather', community: 'Community', civic: 'City' };
   var MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
   var DAYS = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
@@ -174,6 +174,35 @@
       .then(function (x) {
         m.textContent = x.ok ? 'You are on the list. The first brief is on its way soon.' : (x.j && x.j.error) || 'Something went wrong. Try again in a minute.';
         if (x.ok) form.reset();
+      })
+      .catch(function () { m.textContent = 'Could not reach the server. Try again in a minute.'; });
+  });
+
+  // ---------- Unsubscribe (privacy view) ----------
+  // Links in the weekly email look like /?unsubscribe=<id>#privacy. With an id present,
+  // the form needs no typing: one press of the button removes that address.
+  var unsubId = (new URLSearchParams(location.search).get('unsubscribe') || '').toLowerCase();
+  if (!/^[a-f0-9]{64}$/.test(unsubId)) unsubId = '';
+  var unsub = $('unsub-form');
+  if (unsub && unsubId) {
+    $('unsub-intro').textContent = 'Press the button to remove your address from the weekly brief.';
+    $('unsub-email').hidden = true;
+  }
+  if (unsub) unsub.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var m = $('unsub-msg'), em = $('unsub-email').value.trim();
+    if (!unsubId && !EMAIL.test(em)) { m.textContent = 'Enter a valid email address.'; return; }
+    m.textContent = 'Removing...';
+    fetch('/api/unsubscribe', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(unsubId ? { id: unsubId } : { email: em, website: $('unsub-website').value })
+    })
+      .then(function (r) { return r.json().then(function (j) { return { ok: r.ok, j: j }; }); })
+      .then(function (x) {
+        m.textContent = x.ok
+          ? (unsubId ? 'Done. Your address has been removed.' : 'Done. If that address was on the list, it has been removed.')
+          : (x.j && x.j.error) || 'Something went wrong. Try again in a minute.';
+        if (x.ok) unsub.reset();
       })
       .catch(function () { m.textContent = 'Could not reach the server. Try again in a minute.'; });
   });

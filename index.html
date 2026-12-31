@@ -57,7 +57,7 @@
           <button type="submit">Sign me up</button>
         </form>
         <p class="msg" id="signup-msg" role="status"></p>
-        <small>We keep only your email address, use it only for this brief, and never sell or share it. To be removed, email <a href="mailto:dillonkorey@yahoo.com">dillonkorey@yahoo.com</a>.</small>
+        <small>We keep only your email address, use it only for this brief, and never sell or share it. To be removed, use the <a href="#privacy">removal form</a> or email <a href="mailto:dillonkorey@yahoo.com">dillonkorey@yahoo.com</a>.</small>
       </div>
       <div class="home-grid">
         <div class="hc lead" id="home-lead"></div>
@@ -156,12 +156,37 @@
         <div><b>Corrections are made in the open.</b><span>If something here is wrong, email us. It gets fixed and marked as corrected.</span></div>
       </div>
       <p class="contact" id="corrections"></p>
-      <p class="contact"><b>Contact:</b> for corrections, or to be removed from the weekly brief, email <a href="mailto:dillonkorey@yahoo.com">dillonkorey@yahoo.com</a>.</p>
-      <p class="contact"><b>Privacy:</b> the only personal detail this site stores is the email address you give for the weekly brief. It is used only to send that brief and is never sold or shared.</p>
+      <p class="contact"><b>Contact:</b> for corrections, or to be removed from the weekly brief, email <a href="mailto:dillonkorey@yahoo.com">dillonkorey@yahoo.com</a> or use the <a href="#privacy">removal form</a>.</p>
+      <p class="contact"><b>Privacy:</b> the only personal detail this site stores is the email address you give for the weekly brief. It is used only to send that brief and is never sold or shared. <a href="#privacy">Read the privacy page</a>.</p>
       <p class="contact"><b>Surprise Police Department:</b> 623-222-4000 for non-emergencies, as listed on the department's page. Tip line 623-222-TIPS (8477). Emergencies: 911.</p>
       <button class="share" type="button" id="share">Copy link to share</button>
     </section>
     <footer id="footer">Surprise Blotter is an independent resident project. It is not affiliated with the City of Surprise, the Surprise Police Department or any news outlet. Items are short original summaries of reporting and records by the linked sources, which own their work.</footer>
+  </div></div>
+
+  <!-- ===== Privacy (reached by link, not a tab) ===== -->
+  <div class="view" id="v-privacy"><div class="wrap">
+    <section class="sec" id="privacy-policy">
+      <h2>Privacy</h2>
+      <p class="note">What this site keeps about you, and how to be removed.</p>
+      <div class="rules">
+        <div><b>We store only your email address.</b><span>That is the one personal detail we keep, and only if you sign up for the weekly brief. The date you signed up is saved with it.</span></div>
+        <div><b>We use it only for the weekly brief.</b><span>One email a week. Nothing else is sent to it.</span></div>
+        <div><b>We never sell or share it.</b><span>It is kept in private storage that the public site cannot read.</span></div>
+        <div><b>We remove it on request.</b><span>Use the form below and it is deleted right away, or email <a href="mailto:dillonkorey@yahoo.com">dillonkorey@yahoo.com</a>.</span></div>
+      </div>
+      <div class="signup" id="unsubscribe">
+        <h3>Stop the weekly brief</h3>
+        <p id="unsub-intro">Enter the address you signed up with and we will delete it.</p>
+        <form id="unsub-form" novalidate>
+          <label class="hp">Leave this empty <input type="text" id="unsub-website" name="website" tabindex="-1" autocomplete="off"></label>
+          <input type="email" id="unsub-email" name="email" placeholder="you@example.com" autocomplete="email" aria-label="Email address" required>
+          <button type="submit">Remove me</button>
+        </form>
+        <p class="msg" id="unsub-msg" role="status"></p>
+      </div>
+    </section>
+    <footer>Surprise Blotter is an independent resident project. It is not affiliated with the City of Surprise, the Surprise Police Department or any news outlet.</footer>
   </div></div>
 
 </main>
